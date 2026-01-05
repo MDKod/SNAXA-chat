@@ -1,4 +1,3 @@
-        
 💬 SNAXA (CHAT UYGULAMASI)
 
 Bu proje, React (Vite) ile geliştirilmiş bir frontend ve Node.js (Express) + Socket.io ile geliştirilmiş bir backend içeren, full-stack bir real-time (gerçek zamanlı) chat uygulamasıdır.
@@ -47,9 +46,12 @@ Tüm kullanıcılar mesajı anında görür
 
 📸
 
-![screen](../client/src/assets/screen.gif)
+![screen](./client/src/assets/screen.gif)
+
 
 <br>
 
 
-![GIF](../client/src/assets/snaxa.gif)
+
+
+![GIF](./client/src/assets/snaxa.gif)
